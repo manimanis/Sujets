@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="245" viewBox="0 0 460 245" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="2" y="2" width="456" height="241" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f172a">Ajout d'un auteur</text>
+
+  <!-- Identifiant (120px) -->
+  <text x="24" y="72" font-size="13" font-weight="600" fill="#0f172a">Identifiant</text>
+  <rect x="138" y="54" width="120" height="25" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Nom-prénom (250px) -->
+  <text x="24" y="106" font-size="13" font-weight="600" fill="#0f172a">Nom-prénom</text>
+  <rect x="138" y="88" width="250" height="25" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Téléphone (120px) -->
+  <text x="24" y="140" font-size="13" font-weight="600" fill="#0f172a">Téléphone</text>
+  <rect x="138" y="122" width="120" height="25" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Mail (250px) -->
+  <text x="24" y="174" font-size="13" font-weight="600" fill="#0f172a">Mail</text>
+  <rect x="138" y="156" width="250" height="25" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Button -->
+  <rect x="138" y="198" width="84" height="28" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="180" y="217" font-size="12.5" font-weight="600" text-anchor="middle" fill="#0f172a">Ajouter</text>
+</svg>

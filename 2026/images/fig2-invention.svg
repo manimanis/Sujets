@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="395" viewBox="0 0 600 395" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Outer frame -->
+  <rect x="2" y="2" width="596" height="391" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Main fieldset -->
+  <rect x="18" y="22" width="564" height="354" rx="2" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="28" y="11" width="272" height="20" fill="#ffffff"/>
+  <text x="34" y="26" font-size="14" font-weight="700" fill="#0f172a">Ajout d'une invention et ses impacts</text>
+
+  <!-- Fieldset 1: Données sur l'invention -->
+  <rect x="34" y="48" width="530" height="148" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="35" y="196" width="536" height="6" fill="#94a3b8" opacity="0.45"/>
+  <rect x="28" y="54" width="6" height="148" fill="#94a3b8" opacity="0.45"/>
+  <rect x="190" y="38" width="185" height="20" fill="#ffffff"/>
+  <text x="282" y="52" font-size="13" font-weight="700" font-style="italic" text-anchor="middle" fill="#1d4ed8">Données sur l'invention</text>
+
+  <text x="52" y="82" font-size="12.5" font-weight="700" fill="#0f172a">Identifiant</text>
+  <text x="136" y="82" font-size="12.5" fill="#0f172a">:</text>
+  <rect x="148" y="66" width="160" height="24" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <text x="156" y="82" font-size="12.5" fill="#0f172a">A03</text>
+
+  <text x="52" y="114" font-size="12.5" font-weight="700" fill="#0f172a">Libellé</text>
+  <text x="136" y="114" font-size="12.5" fill="#0f172a">:</text>
+  <rect x="148" y="98" width="160" height="24" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <text x="156" y="114" font-size="12" font-family="Consolas, monospace" fill="#0f172a">AGENTIC␣␣␣␣AI.</text>
+
+  <text x="52" y="146" font-size="12.5" font-weight="700" fill="#0f172a">Année</text>
+  <text x="136" y="146" font-size="12.5" fill="#0f172a">:</text>
+  <rect x="148" y="130" width="76" height="24" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <text x="156" y="146" font-size="12.5" fill="#0f172a">2026</text>
+  <text x="210" y="146" font-size="11" fill="#475569">↕</text>
+
+  <text x="52" y="178" font-size="12.5" font-weight="700" fill="#0f172a">Domaine</text>
+  <text x="136" y="178" font-size="12.5" fill="#0f172a">:</text>
+  <rect x="148" y="162" width="186" height="24" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <text x="156" y="178" font-size="12" fill="#0f172a">Intelligence artificielle</text>
+  <polyline points="319,172 323,176 327,172" fill="none" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Fieldset 2: Impacts sur les secteurs d'application -->
+  <rect x="34" y="220" width="530" height="110" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="35" y="330" width="536" height="6" fill="#94a3b8" opacity="0.45"/>
+  <rect x="28" y="226" width="6" height="110" fill="#94a3b8" opacity="0.45"/>
+  <rect x="160" y="210" width="265" height="20" fill="#ffffff"/>
+  <text x="292" y="224" font-size="13" font-weight="700" font-style="italic" text-anchor="middle" fill="#1d4ed8">Impacts sur les secteurs d'application</text>
+
+  <text x="52" y="252" font-size="12.5" font-weight="700" fill="#0f172a">Secteurs d'application :</text>
+  <!-- Checked Numérique -->
+  <rect x="206" y="240" width="14" height="14" rx="2" fill="#2563eb" stroke="#1d4ed8"/>
+  <polyline points="209,247 212,250 217,244" fill="none" stroke="#fff" stroke-width="1.8"/>
+  <text x="225" y="252" font-size="12.5" fill="#0f172a">Numérique</text>
+  <!-- Unchecked Electronique -->
+  <rect x="308" y="240" width="14" height="14" rx="2" fill="#fff" stroke="#64748b"/>
+  <text x="327" y="252" font-size="12.5" fill="#0f172a">Electronique</text>
+  <!-- Checked Mécanique -->
+  <rect x="418" y="240" width="14" height="14" rx="2" fill="#2563eb" stroke="#1d4ed8"/>
+  <polyline points="421,247 424,250 429,244" fill="none" stroke="#fff" stroke-width="1.8"/>
+  <text x="437" y="252" font-size="12.5" fill="#0f172a">Mécanique</text>
+
+  <text x="52" y="284" font-size="12.5" font-weight="700" fill="#0f172a">Revenu</text>
+  <text x="194" y="284" font-size="12.5" fill="#0f172a">:</text>
+  <rect x="206" y="268" width="82" height="24" rx="2" fill="#f8fafc" stroke="#64748b"/>
+  <text x="214" y="284" font-size="12" fill="#0f172a">100</text>
+  <text x="275" y="284" font-size="10.5" fill="#475569">↕</text>
+  <rect x="308" y="268" width="82" height="24" rx="2" fill="#f8fafc" stroke="#64748b"/>
+  <text x="377" y="284" font-size="10.5" fill="#475569">↕</text>
+  <rect x="410" y="268" width="82" height="24" rx="2" fill="#f8fafc" stroke="#64748b"/>
+  <text x="418" y="284" font-size="12" fill="#0f172a">70</text>
+  <text x="479" y="284" font-size="10.5" fill="#475569">↕</text>
+
+  <text x="52" y="314" font-size="12.5" font-weight="700" fill="#0f172a">Total des revenus</text>
+  <text x="194" y="314" font-size="12.5" fill="#0f172a">:</text>
+  <text x="206" y="314" font-size="12.5" font-weight="700" fill="#0f172a">170</text>
+
+  <!-- Buttons -->
+  <rect x="424" y="344" width="76" height="24" rx="3" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="462" y="360" font-size="12" text-anchor="middle" fill="#0f172a">Enregistrer</text>
+  <rect x="506" y="344" width="60" height="24" rx="3" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="536" y="360" font-size="12" text-anchor="middle" fill="#0f172a">Annuler</text>
+</svg>

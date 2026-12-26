@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="305" viewBox="0 0 460 305" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="2" y="2" width="456" height="301" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f172a">Ajout d'un cours</text>
+
+  <!-- Code -->
+  <text x="24" y="72" font-size="13" font-weight="600" fill="#0f172a">Code</text>
+  <rect x="132" y="54" width="250" height="26" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <rect x="135" y="57" width="244" height="20" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Intitulé -->
+  <text x="24" y="108" font-size="13" font-weight="600" fill="#0f172a">Intitulé</text>
+  <rect x="132" y="90" width="250" height="26" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <rect x="135" y="93" width="244" height="20" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Description -->
+  <text x="24" y="144" font-size="13" font-weight="600" fill="#0f172a">Description</text>
+  <rect x="132" y="128" width="250" height="120" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <rect x="135" y="131" width="244" height="114" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Button -->
+  <rect x="132" y="262" width="84" height="28" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="174" y="281" font-size="12.5" font-weight="600" text-anchor="middle" fill="#0f172a">Ajouter</text>
+</svg>

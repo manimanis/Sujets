@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Frame -->
+  <rect x="2" y="2" width="676" height="326" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Blue header -->
+  <rect x="2" y="2" width="676" height="92" rx="4" fill="#1d4ed8"/>
+  <text x="340" y="32" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">Gestion des Incendies</text>
+  <text x="340" y="54" font-size="13.5" text-anchor="middle" fill="#dbeafe">Statistiques des Incendies</text>
+  <!-- Nav links -->
+  <g font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">
+    <text x="200" y="80">Accueil</text>
+    <text x="340" y="80">Ajout des données</text>
+    <text x="480" y="80" text-decoration="underline">Statistiques</text>
+  </g>
+
+  <!-- Title -->
+  <text x="340" y="128" font-size="15.5" font-weight="700" text-anchor="middle" fill="#0f172a">Statistiques des types d'interventions</text>
+
+  <!-- Date start -->
+  <text x="36" y="164" font-size="12.5" font-weight="600" fill="#0f172a">Date et heure de début d'une intervention :</text>
+  <rect x="315" y="147" width="136" height="25" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="325" y="164" font-size="12" fill="#334155">01 / 07 / 2025</text>
+  <rect x="462" y="147" width="108" height="25" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="472" y="164" font-size="12" fill="#334155">00 : 00 AM</text>
+
+  <!-- Date end -->
+  <text x="36" y="198" font-size="12.5" font-weight="600" fill="#0f172a">Date et heure de fin d'une intervention :</text>
+  <rect x="315" y="181" width="136" height="25" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="325" y="198" font-size="12" fill="#334155">01 / 07 / 2025</text>
+  <rect x="462" y="181" width="108" height="25" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="472" y="198" font-size="12" fill="#334155">11 : 59 PM</text>
+
+  <!-- Checkboxes -->
+  <text x="36" y="232" font-size="12.5" font-weight="600" fill="#0f172a">Type(s) d'intervention(s) :</text>
+  <rect x="220" y="220" width="13" height="13" rx="2" fill="#fff" stroke="#475569"/>
+  <text x="238" y="231" font-size="12.5" fill="#0f172a">Aérienne</text>
+  <rect x="312" y="220" width="13" height="13" rx="2" fill="#fff" stroke="#475569"/>
+  <text x="330" y="231" font-size="12.5" fill="#0f172a">Terrestre</text>
+  <rect x="406" y="220" width="13" height="13" rx="2" fill="#fff" stroke="#475569"/>
+  <text x="424" y="231" font-size="12.5" fill="#0f172a">Maritime</text>
+  <rect x="500" y="220" width="13" height="13" rx="2" fill="#fff" stroke="#475569"/>
+  <text x="518" y="231" font-size="12.5" fill="#0f172a">Mixte</text>
+
+  <!-- Yellow buttons -->
+  <rect x="236" y="252" width="96" height="28" rx="4" fill="#facc15" stroke="#ca8a04"/>
+  <text x="284" y="271" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0f172a">Envoyer</text>
+  <rect x="348" y="252" width="96" height="28" rx="4" fill="#facc15" stroke="#ca8a04"/>
+  <text x="396" y="271" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0f172a">Annuler</text>
+
+  <!-- Footer -->
+  <rect x="2" y="294" width="676" height="34" rx="4" fill="#0f172a"/>
+  <text x="340" y="316" font-size="12" text-anchor="middle" fill="#ffffff">Gestion des Incendies - GeoIncendie 2025</text>
+</svg>

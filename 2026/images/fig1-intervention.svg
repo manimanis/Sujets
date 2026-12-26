@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="275" viewBox="0 0 680 275" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Outer frame -->
+  <rect x="2" y="2" width="676" height="271" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <!-- Fieldset border -->
+  <rect x="18" y="24" width="644" height="232" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Legend -->
+  <rect x="28" y="12" width="168" height="22" fill="#ffffff"/>
+  <text x="34" y="28" font-size="14" font-weight="700" fill="#0f172a">Nouvelle intervention</text>
+
+  <!-- Row 1: Nature intervention -->
+  <text x="34" y="60" font-size="13" font-weight="700" fill="#0f172a">Nature intervention</text>
+  <circle cx="234" cy="55" r="7" fill="#fff" stroke="#475569" stroke-width="1.4"/>
+  <text x="247" y="60" font-size="13" fill="#0f172a">Déploiement</text>
+  <circle cx="348" cy="55" r="7" fill="#fff" stroke="#475569" stroke-width="1.4"/>
+  <text x="361" y="60" font-size="13" fill="#0f172a">Maintenance</text>
+
+  <!-- Row 2: Date & Heure -->
+  <text x="34" y="96" font-size="13" font-weight="700" fill="#0f172a">Date</text>
+  <rect x="226" y="79" width="142" height="26" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="234" y="97" font-size="12.5" fill="#475569">jj/mm/aaaa</text>
+  <!-- Calendar icon -->
+  <rect x="346" y="86" width="13" height="12" rx="1" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <line x1="346" y1="90" x2="359" y2="90" stroke="#334155" stroke-width="1.2"/>
+
+  <text x="410" y="96" font-size="13" font-weight="700" fill="#0f172a">Heure</text>
+  <rect x="478" y="79" width="150" height="26" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="488" y="97" font-size="12.5" fill="#475569">--:--</text>
+  <!-- Clock icon -->
+  <circle cx="612" cy="92" r="6" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <polyline points="612,88 612,92 615,94" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Row 3: Satellite -->
+  <text x="34" y="132" font-size="13" font-weight="700" fill="#0f172a">Satellite</text>
+  <rect x="226" y="115" width="190" height="26" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="234" y="133" font-size="12.5" fill="#475569">Sélectionner un satellite</text>
+  <polyline points="400,125 404,130 408,125" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Row 4: Identifiant mission -->
+  <text x="34" y="168" font-size="13" font-weight="700" fill="#0f172a">Identifiant mission</text>
+  <rect x="226" y="151" width="180" height="26" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="234" y="169" font-size="12" fill="#64748b">Une lettre suivie de 4 chiffres</text>
+
+  <!-- Row 5: Description -->
+  <text x="34" y="204" font-size="13" font-weight="700" fill="#0f172a">Description</text>
+  <rect x="226" y="187" width="180" height="26" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- Buttons -->
+  <rect x="478" y="218" width="76" height="28" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="516" y="237" font-size="12.5" font-weight="600" text-anchor="middle" fill="#64748b">Annuler</text>
+  <rect x="562" y="218" width="84" height="28" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="604" y="237" font-size="12.5" font-weight="600" text-anchor="middle" fill="#64748b">Enregistrer</text>
+</svg>

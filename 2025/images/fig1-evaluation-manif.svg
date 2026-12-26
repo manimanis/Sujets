@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="2" y="2" width="596" height="316" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Fieldset -->
+  <rect x="18" y="24" width="564" height="278" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="28" y="13" width="232" height="22" fill="#ffffff"/>
+  <text x="34" y="29" font-size="14" font-weight="700" fill="#dc2626">Évaluation d'une manifestation</text>
+
+  <!-- Manifestation select -->
+  <text x="36" y="62" font-size="13" font-weight="700" fill="#0f172a">Manifestation :</text>
+  <rect x="150" y="45" width="240" height="26" rx="2" fill="#f8fafc" stroke="#64748b"/>
+  <text x="158" y="63" font-size="12.5" fill="#334155">Choisir une manifestation</text>
+  <polyline points="374,56 378,60 382,56" fill="none" stroke="#334155" stroke-width="1.4"/>
+
+  <line x1="34" y1="84" x2="564" y2="84" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- Table headers -->
+  <rect x="36" y="96" width="240" height="28" fill="#fef08a" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="156" y="115" font-size="13" font-weight="700" font-style="italic" text-anchor="middle" fill="#0f172a">Service</text>
+  <rect x="286" y="96" width="276" height="28" fill="#fef08a" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="424" y="115" font-size="13" font-weight="700" font-style="italic" text-anchor="middle" fill="#0f172a">Note</text>
+
+  <!-- Rows -->
+  <g font-size="12.5" fill="#0f172a">
+    <text x="44" y="148" font-weight="600">Accueil :</text>
+    <line x1="150" y1="144" x2="262" y2="144" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="152" cy="144" r="6" fill="#2563eb"/>
+    <text x="370" y="149" font-size="16" fill="#94a3b8">☆ ☆ ☆ ☆ ☆</text>
+
+    <text x="44" y="178" font-weight="600">Confort :</text>
+    <line x1="150" y1="174" x2="262" y2="174" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="152" cy="174" r="6" fill="#2563eb"/>
+    <text x="370" y="179" font-size="16" fill="#94a3b8">☆ ☆ ☆ ☆ ☆</text>
+
+    <text x="44" y="208" font-weight="600">Signalétique :</text>
+    <line x1="150" y1="204" x2="262" y2="204" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="152" cy="204" r="6" fill="#2563eb"/>
+    <text x="370" y="209" font-size="16" fill="#94a3b8">☆ ☆ ☆ ☆ ☆</text>
+
+    <text x="44" y="238" font-weight="600">Logistique :</text>
+    <line x1="150" y1="234" x2="262" y2="234" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="152" cy="234" r="6" fill="#2563eb"/>
+    <text x="370" y="239" font-size="16" fill="#94a3b8">☆ ☆ ☆ ☆ ☆</text>
+  </g>
+
+  <text x="44" y="274" font-size="13" font-weight="700" fill="#0f172a">Note totale : <tspan fill="#dc2626">0/20</tspan></text>
+
+  <!-- Buttons -->
+  <rect x="410" y="256" width="72" height="28" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="446" y="275" font-size="12.5" font-weight="600" text-anchor="middle" fill="#0f172a">Valider</text>
+  <rect x="490" y="256" width="72" height="28" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="526" y="275" font-size="12.5" font-weight="600" text-anchor="middle" fill="#0f172a">Annuler</text>
+</svg>
