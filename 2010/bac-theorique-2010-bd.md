@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2010-bd.pdf) · [✅ Corrigé](./bac-theorique-2010-bd-corrige.pdf) · [⬅️ 2009 Contrôle](../2009/bac-theorique-2009-controle-bd.md) · [2010 Contrôle ➡️](../2010/bac-theorique-2010-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2010-bd.pdf) · [✅ Corrigé](./bac-theorique-2010-bd-corrige.pdf) · [⬅️ 2011 Contrôle](../2011/bac-theorique-2011-controle-bd.md) · [2010 Contrôle ➡️](../2010/bac-theorique-2010-controle-bd.md)
 <!-- /NAV_BAR -->
 
 <!-- Page 1/4 -->

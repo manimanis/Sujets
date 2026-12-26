@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2020-controle-bd.pdf) · [⬅️ 2020 Principale](../2020/bac-theorique-2020-bd.md) · [2021 Principale ➡️](../2021/bac-theorique-2021-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2020-controle-bd.pdf) · [⬅️ 2020 Principale](../2020/bac-theorique-2020-bd.md) · [2019 Principale ➡️](../2019/bac-theorique-2019-bd.md)
 <!-- /NAV_BAR -->
 
 # EXAMEN DU BACCALAURÉAT — SESSION 2020 (Session de contrôle)

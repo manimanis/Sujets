@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2023-controle-sti.pdf) · [⬅️ 2023 Principale](../2023/bac-theorique-2023-sti.md) · [2024 Principale ➡️](../2024/bac-theorique-2024-sti.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2023-controle-sti.pdf) · [⬅️ 2023 Principale](../2023/bac-theorique-2023-sti.md) · [2022 Principale ➡️](../2022/bac-theorique-2022-bd.md)
 <!-- /NAV_BAR -->
 
 # RÉPUBLIQUE TUNISIENNE — MINISTÈRE DE L'ÉDUCATION

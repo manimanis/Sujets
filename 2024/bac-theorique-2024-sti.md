@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2024-sti.pdf) · [⬅️ 2023 Contrôle](../2023/bac-theorique-2023-controle-sti.md) · [2024 Contrôle ➡️](../2024/bac-theorique-2024-controle-sti.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2024-sti.pdf) · [⬅️ 2025 Contrôle](../2025/bac-theorique-2025-controle-bd.md) · [2024 Contrôle ➡️](../2024/bac-theorique-2024-controle-sti.md)
 <!-- /NAV_BAR -->
 
 # EXAMEN DU BACCALAURÉAT — Session principale 2024
@@ -533,8 +533,9 @@ Le site est composé des pages **index.html**, **mesStyles.css**, **controles.js
 
 #### Page "index.html"
 
-- **Figure1 : mode création** — Carte de la Tunisie (`img`) avec zones carrées colorées repérées (`b1`, `b2`, etc.), zone d'affichage (`info2`), champ caché (`info1`) et bouton `Plus de détails` (`btn`).
-- **Figure2 : mode aperçu** — Carte de la Tunisie avec zones circulaires colorées ; au survol d'une zone, le texte `Sejnane 367` s'affiche à l'emplacement `info2`, avec le bouton `Plus de détails` en haut à droite.
+**Figure1 (mode création) et Figure2 (mode aperçu)**
+
+![Figure 1 et Figure 2 : Carte des barrages de la Tunisie](./images/fig1-fig2-barrages.svg)
 
 **Figure3 : extrait du code HTML**
 

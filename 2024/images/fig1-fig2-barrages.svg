@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="310" viewBox="0 0 680 310" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="2" y="2" width="676" height="306" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Figure 1: mode création -->
+  <g transform="translate(20, 16)">
+    <text x="150" y="16" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">Figure 1 : mode création</text>
+    <rect x="0" y="26" width="300" height="252" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <!-- Stylized map of Tunisia -->
+    <path d="M128,44 L166,46 L176,68 L162,88 L178,108 L156,136 L168,162 L192,190 L182,226 L152,258 L128,248 L124,208 L104,178 L112,138 L98,104 L112,68 Z" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8"/>
+    <!-- Square zones b1, b2, b3 -->
+    <rect x="130" y="64" width="16" height="16" fill="#ef4444" stroke="#7f1d1d"/>
+    <text x="138" y="76" font-size="8.5" font-weight="700" text-anchor="middle" fill="#fff">b1</text>
+    <rect x="150" y="96" width="16" height="16" fill="#f59e0b" stroke="#78350f"/>
+    <text x="158" y="108" font-size="8.5" font-weight="700" text-anchor="middle" fill="#fff">b2</text>
+    <rect x="128" y="128" width="16" height="16" fill="#10b981" stroke="#064e3b"/>
+    <text x="136" y="140" font-size="8.5" font-weight="700" text-anchor="middle" fill="#fff">b3</text>
+    <!-- Info / Button box -->
+    <rect x="196" y="42" width="92" height="26" rx="2" fill="#fff" stroke="#64748b"/>
+    <text x="242" y="59" font-size="10.5" text-anchor="middle" fill="#64748b">info2</text>
+    <rect x="196" y="74" width="92" height="20" rx="2" fill="#fef3c7" stroke="#d97706" stroke-dasharray="3,2"/>
+    <text x="242" y="88" font-size="9.5" text-anchor="middle" fill="#92400e">info1 (hidden)</text>
+    <rect x="196" y="102" width="92" height="24" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+    <text x="242" y="118" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0f172a">Plus de détails</text>
+  </g>
+
+  <!-- Figure 2: mode aperçu -->
+  <g transform="translate(360, 16)">
+    <text x="150" y="16" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">Figure 2 : mode aperçu</text>
+    <rect x="0" y="26" width="300" height="252" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <!-- Stylized map of Tunisia -->
+    <path d="M128,44 L166,46 L176,68 L162,88 L178,108 L156,136 L168,162 L192,190 L182,226 L152,258 L128,248 L124,208 L104,178 L112,138 L98,104 L112,68 Z" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8"/>
+    <!-- Circular zones -->
+    <circle cx="138" cy="72" r="8" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.5"/>
+    <circle cx="158" cy="104" r="8" fill="#f59e0b" stroke="#78350f" stroke-width="1.5"/>
+    <circle cx="136" cy="136" r="8" fill="#10b981" stroke="#064e3b" stroke-width="1.5"/>
+    <!-- Displayed info2 & button -->
+    <rect x="190" y="42" width="100" height="28" rx="3" fill="#0f172a"/>
+    <text x="240" y="60" font-size="11.5" font-weight="700" text-anchor="middle" fill="#38bdf8">Sejnane 367</text>
+    <rect x="190" y="78" width="100" height="24" rx="3" fill="#2563eb"/>
+    <text x="240" y="94" font-size="10.5" font-weight="600" text-anchor="middle" fill="#ffffff">Plus de détails</text>
+  </g>
+</svg>

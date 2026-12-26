@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2012-controle-bd.pdf) · [✅ Corrigé](./bac-theorique-2012-controle-bd-corrige.pdf) · [⬅️ 2012 Principale](../2012/bac-theorique-2012-bd.md) · [2013 Principale ➡️](../2013/bac-theorique-2013-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2012-controle-bd.pdf) · [✅ Corrigé](./bac-theorique-2012-controle-bd-corrige.pdf) · [⬅️ 2012 Principale](../2012/bac-theorique-2012-bd.md) · [2011 Principale ➡️](../2011/bac-theorique-2011-bd.md)
 <!-- /NAV_BAR -->
 
 | REPUBLIQUE TUNISIENNE<br>MINISTERE DE L'EDUCATION | **EXAMEN DU BACCALAUREAT**<br>**SESSION DE JUIN 2012** | | |

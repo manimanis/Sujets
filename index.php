@@ -602,16 +602,16 @@
           (et 2 partiels pour 2015).<br>
           • <b>Corrigés Officiels :</b> <b>26 corrigés théoriques disponibles</b> (Principale & Contrôle).<br>
           • <b>Index & navigation Markdown :</b> <a href="view.php?file=README.md"
-            style="color:#38bdf8;font-weight:600;text-decoration:none;">Consulter le README.md</a> (navigation
-          chronologique 2008 → 2026).
+            style="color:#38bdf8;font-weight:600;text-decoration:none;">Consulter le README.md</a> (ordre
+          chronologique descendant 2026 → 2008).
         </div>
       </div>
     </header>
 
     <?php
-    $theoManifest = __DIR__ . '/theorique_manifest.json';
-    $ctrlManifest = __DIR__ . '/controle_manifest.json';
-    $corrManifest = __DIR__ . '/corriges_manifest.json';
+    $theoManifest = __DIR__ . '/data/theorique_manifest.json';
+    $ctrlManifest = __DIR__ . '/data/controle_manifest.json';
+    $corrManifest = __DIR__ . '/data/corriges_manifest.json';
 
     $theoItems = file_exists($theoManifest) ? json_decode(file_get_contents($theoManifest), true) : [];
     $ctrlItems = file_exists($ctrlManifest) ? json_decode(file_get_contents($ctrlManifest), true) : [];
@@ -727,8 +727,11 @@
           </svg>
           Avec Corrigé (<?= $totalCorrigesCount ?>)
         </button>
-        <button class="filter-btn" data-filter="theorique-p">Théorique Principale (<?= count($theoItems) ?>)</button>
-        <button class="filter-btn" data-filter="theorique-c">Théorique Contrôle (<?= count($ctrlItems) ?>)</button>
+        <button class="filter-btn" data-filter="theorique-p">Principale (<?= count($theoItems) ?>)</button>
+        <button class="filter-btn" data-filter="theorique-c">Contrôle (<?= count($ctrlItems) ?>)</button>
+        <button class="filter-btn" data-filter="era-sti">STI + Web (2023–2026)</button>
+        <button class="filter-btn" data-filter="era-bd">BD (2008–2022)</button>
+        <a id="fullSearchLink" href="search.php" class="filter-btn" style="text-decoration:none;border-color:rgba(6,182,212,0.4);color:#67e8f9;">🔎 Plein texte</a>
       </div>
     </div>
 
@@ -786,7 +789,7 @@
 
               $hasCorrige = (!empty($file['corrige']) || !empty($file['corriges']));
               ?>
-              <div class="card" data-category="<?= $cat ?>" data-has-corrige="<?= $hasCorrige ? '1' : '0' ?>"
+              <div class="card" data-category="<?= $cat ?>" data-era="<?= $file['year'] >= 2023 ? 'sti' : 'bd' ?>" data-has-corrige="<?= $hasCorrige ? '1' : '0' ?>"
                 data-search="<?= htmlspecialchars(strtolower($year . ' ' . $title . ' ' . $file['name'] . ' ' . $summary . ' ' . $source . ' ' . $badgeLabel . ($hasCorrige ? ' corrigé solution' : ''))) ?>">
                 <div>
                   <div class="card-header">
@@ -879,6 +882,7 @@
         cards.forEach(card => {
           const searchData = card.getAttribute('data-search');
           const category = card.getAttribute('data-category');
+          const era = card.getAttribute('data-era');
           const hasCorrige = card.getAttribute('data-has-corrige') === '1';
 
           const matchesSearch = searchData.includes(query);
@@ -888,6 +892,10 @@
             matchesFilter = true;
           } else if (currentFilter === 'has-corrige') {
             matchesFilter = hasCorrige;
+          } else if (currentFilter === 'era-sti') {
+            matchesFilter = (era === 'sti');
+          } else if (currentFilter === 'era-bd') {
+            matchesFilter = (era === 'bd');
           } else {
             matchesFilter = (category === currentFilter);
           }
@@ -904,11 +912,17 @@
       });
     }
 
-    searchInput.addEventListener('input', applyFilter);
+    const fullSearchLink = document.getElementById('fullSearchLink');
+    searchInput.addEventListener('input', () => {
+      applyFilter();
+      const q = searchInput.value.trim();
+      fullSearchLink.href = q ? 'search.php?q=' + encodeURIComponent(q) : 'search.php';
+    });
 
     filterBtns.forEach(btn => {
+      if (btn.tagName !== 'BUTTON') return;
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach(b => { if (b.tagName === 'BUTTON') b.classList.remove('active'); });
         btn.classList.add('active');
         currentFilter = btn.getAttribute('data-filter');
         applyFilter();

@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2019-bd.pdf) · [✅ Corrigé](./bac-theorique-2019-bd-corrige.pdf) · [⬅️ 2018 Contrôle](../2018/bac-theorique-2018-controle-bd.md) · [2019 Contrôle ➡️](../2019/bac-theorique-2019-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2019-bd.pdf) · [✅ Corrigé](./bac-theorique-2019-bd-corrige.pdf) · [⬅️ 2020 Contrôle](../2020/bac-theorique-2020-controle-bd.md) · [2019 Contrôle ➡️](../2019/bac-theorique-2019-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # RÉPUBLIQUE TUNISIENNE — MINISTÈRE DE L'ÉDUCATION

@@ -17,7 +17,7 @@ Ce dépôt rassemble **19 années** d'épreuves nationales tunisiennes de la sec
 - **Sujets théoriques (PDF)** : **38** (19 sessions principales + 19 sessions de contrôle)
 - **Sujets théoriques (Markdown)** : **36 complets** · **2 partiels** (`2015`, pages 1–2/8)
 - **Corrigés théoriques (PDF)** : **26** (2008–2019 et 2022)
-- **Sujets pratiques (PDF)** : **32** (TIC / STI selon l'année)
+- **Sujets pratiques (PDF)** : **34** (plus 1 archive ressources `.rar` et 41 corrigés pratiques dans `Pratique/`, soit **76 fichiers**)
 
 > **Convention de nommage** :
 > - `bac-theorique-<année>-bd.md` / `.pdf` — Session principale (ou `-sti` pour 2023–2024)

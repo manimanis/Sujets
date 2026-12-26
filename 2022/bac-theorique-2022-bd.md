@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2022-bd.pdf) · [✅ Corrigé](./bac-theorique-2022-sti-corrige.pdf) · [⬅️ 2021 Contrôle](../2021/bac-theorique-2021-controle-bd.md) · [2022 Contrôle ➡️](../2022/bac-theorique-2022-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2022-bd.pdf) · [✅ Corrigé](./bac-theorique-2022-sti-corrige.pdf) · [⬅️ 2023 Contrôle](../2023/bac-theorique-2023-controle-sti.md) · [2022 Contrôle ➡️](../2022/bac-theorique-2022-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # RÉPUBLIQUE TUNISIENNE — MINISTÈRE DE L'ÉDUCATION

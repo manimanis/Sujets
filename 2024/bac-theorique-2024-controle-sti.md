@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2024-controle-sti.pdf) · [⬅️ 2024 Principale](../2024/bac-theorique-2024-sti.md) · [2025 Principale ➡️](../2025/bac-theorique-2025-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2024-controle-sti.pdf) · [⬅️ 2024 Principale](../2024/bac-theorique-2024-sti.md) · [2023 Principale ➡️](../2023/bac-theorique-2023-sti.md)
 <!-- /NAV_BAR -->
 
 # EXAMEN DU BACCALAURÉAT — Session de contrôle 2024
@@ -226,9 +226,7 @@ En se basant sur la figure ***Figure4 (page 14)***, répondre aux questions suiv
 
 **3)** Mettre une croix (**X**) dans la case correspondante à chaque aperçu du formulaire qui permet d'activer, après soumission, l'exécution de la fonction **formater()** indiquée à la ligne N°**19**.
 
-- [ ] **Aperçu 1 :** `Avis et commentaire` — `( ) J'aime` `( ) Je n'aime pas` — champ texte : `bravo` — bouton `Envoyer`
-- [ ] **Aperçu 2 :** `Avis et commentaire` — `( ) J'aime` `( ) Je n'aime pas` — champ texte : *(vide)* — bouton `Envoyer`
-- [ ] **Aperçu 3 :** `Avis et commentaire` — `( ) J'aime` `(•) Je n'aime pas` — champ texte : *(vide)* — bouton `Envoyer`
+![Aperçus 1, 2 et 3 : Avis et commentaire](./images/apercus-avis-commentaire.svg)
 
 **4)** D'après la ligne N°**19**, dans quel élément du formulaire sera placé le résultat de l'exécution de la fonction **formater(comment)** ?
 
@@ -447,7 +445,9 @@ Le site est composé des pages **index.html**, **mesStyles.css**, **mesControles
 
 #### Page "index.html"
 
-**Figure1 : mode aperçu** — Page web avec en-tête `Tech@boot : L'univers fascinant de la robotique`, section principale affichant le lecteur vidéo (`0:00 / 0:11`), une zone déployable `► Détails`, un formulaire `Avis et commentaire` (boutons radio `J'aime` / `Je n'aime pas`, champ texte, bouton `Envoyer`), une barre latérale à droite avec 3 vignettes (`Poubelle intelligente`, `Programmez votre 1er robot`, `Robotique pour enfants`), et un pied de page `Contact : support@techboot.info`.
+**Figure1 : mode aperçu**
+
+![Figure1 : Tech@boot](./images/fig1-techboot.svg)
 
 **Figure2 : extrait du code HTML**
 

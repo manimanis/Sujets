@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="2" y="2" width="716" height="386" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="12" y="12" width="696" height="48" rx="4" fill="#1e3a8a"/>
+  <text x="360" y="42" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">Tech@boot : L'univers fascinant de la robotique</text>
+
+  <!-- Main Section (left) -->
+  <rect x="12" y="70" width="496" height="266" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- Video Player -->
+  <rect x="26" y="84" width="468" height="122" rx="4" fill="#0f172a"/>
+  <polygon points="246,125 246,161 278,143" fill="#e2e8f0"/>
+  <rect x="26" y="182" width="468" height="24" fill="#1e293b"/>
+  <text x="38" y="198" font-size="11" fill="#e2e8f0">▶  0:00 / 0:11</text>
+  <line x1="126" y1="194" x2="430" y2="194" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="128" cy="194" r="5" fill="#38bdf8"/>
+  <text x="454" y="198" font-size="11" fill="#e2e8f0">🔊 ⛶</text>
+
+  <!-- Details -->
+  <text x="28" y="227" font-size="12.5" font-weight="600" fill="#334155">▸ Détails</text>
+
+  <!-- Form: Avis et commentaire -->
+  <rect x="26" y="244" width="468" height="80" rx="3" fill="#f8fafc" stroke="#64748b"/>
+  <rect x="36" y="236" width="132" height="16" fill="#ffffff"/>
+  <text x="42" y="248" font-size="12" font-weight="700" fill="#0f172a">Avis et commentaire</text>
+  <circle cx="44" cy="272" r="5.5" fill="#fff" stroke="#475569"/>
+  <text x="55" y="276" font-size="12" fill="#0f172a">J'aime</text>
+  <circle cx="116" cy="272" r="5.5" fill="#fff" stroke="#475569"/>
+  <text x="127" y="276" font-size="12" fill="#0f172a">Je n'aime pas</text>
+  <rect x="38" y="288" width="352" height="24" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <rect x="402" y="288" width="76" height="24" rx="3" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="440" y="304" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0f172a">Envoyer</text>
+
+  <!-- Sidebar Nav (right) -->
+  <rect x="518" y="70" width="190" height="266" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <g transform="translate(530, 82)">
+    <rect x="0" y="0" width="166" height="54" rx="3" fill="#e0f2fe" stroke="#38bdf8"/>
+    <text x="83" y="32" font-size="20" text-anchor="middle">🤖</text>
+    <text x="83" y="68" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a">Poubelle intelligente</text>
+  </g>
+  <g transform="translate(530, 162)">
+    <rect x="0" y="0" width="166" height="54" rx="3" fill="#ede9fe" stroke="#8b5cf6"/>
+    <text x="83" y="32" font-size="20" text-anchor="middle">⚙️</text>
+    <text x="83" y="68" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0f172a">Programmez votre 1er robot</text>
+  </g>
+  <g transform="translate(530, 242)">
+    <rect x="0" y="0" width="166" height="54" rx="3" fill="#dcfce7" stroke="#22c55e"/>
+    <text x="83" y="32" font-size="20" text-anchor="middle">🧩</text>
+    <text x="83" y="68" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a">Robotique pour enfants</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="12" y="346" width="696" height="32" rx="4" fill="#0f172a"/>
+  <text x="360" y="366" font-size="12" text-anchor="middle" fill="#f8fafc">Contact : support@techboot.info</text>
+</svg>

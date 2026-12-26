@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2011-bd.pdf) · [✅ Corrigé](./bac-theorique-2011-bd-corrige.pdf) · [⬅️ 2010 Contrôle](../2010/bac-theorique-2010-controle-bd.md) · [2011 Contrôle ➡️](../2011/bac-theorique-2011-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2011-bd.pdf) · [✅ Corrigé](./bac-theorique-2011-bd-corrige.pdf) · [⬅️ 2012 Contrôle](../2012/bac-theorique-2012-controle-bd.md) · [2011 Contrôle ➡️](../2011/bac-theorique-2011-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # RÉPUBLIQUE TUNISIENNE

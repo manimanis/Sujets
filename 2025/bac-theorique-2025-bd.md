@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2025-bd.pdf) · [⬅️ 2024 Contrôle](../2024/bac-theorique-2024-controle-sti.md) · [2025 Contrôle ➡️](../2025/bac-theorique-2025-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2025-bd.pdf) · [⬅️ 2026 Contrôle](../2026/bac-theorique-2026-controle-bd.md) · [2025 Contrôle ➡️](../2025/bac-theorique-2025-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # EXAMEN DU BACCALAURÉAT — Session principale 2025

@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2014-bd.pdf) · [✅ Corrigé](./bac-theorique-2014-bd-corrige.pdf) · [⬅️ 2013 Contrôle](../2013/bac-theorique-2013-controle-bd.md) · [2014 Contrôle ➡️](../2014/bac-theorique-2014-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2014-bd.pdf) · [✅ Corrigé](./bac-theorique-2014-bd-corrige.pdf) · [⬅️ 2015 Contrôle](../2015/bac-theorique-2015-controle-bd.md) · [2014 Contrôle ➡️](../2014/bac-theorique-2014-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # Examen du Baccalauréat — Session de juin 2014 (Session principale)

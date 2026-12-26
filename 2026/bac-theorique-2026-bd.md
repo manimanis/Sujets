@@ -1,5 +1,5 @@
 <!-- NAV_BAR -->
-> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2026-bd.pdf) · [⬅️ 2025 Contrôle](../2025/bac-theorique-2025-controle-bd.md) · [2026 Contrôle ➡️](../2026/bac-theorique-2026-controle-bd.md)
+> [🏠 README](../README.md) · [📄 PDF](./bac-theorique-2026-bd.pdf) · [2026 Contrôle ➡️](../2026/bac-theorique-2026-controle-bd.md)
 <!-- /NAV_BAR -->
 
 # Baccalauréat Tunisien — Session principale 2026
